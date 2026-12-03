@@ -15,13 +15,13 @@ I enjoy developing applications, working with databases, and improving my softwa
 
 ## 🚀 Featured Projects
 
-### 🔐 Password Management API
+### 🔐 [Password Management API](https://github.com/aslidundar/SifreYonetimAPI)
 A secure password management Web API built with ASP.NET Core 8, Entity Framework Core, and Microsoft SQL Server.
 
-### 📋 Complaint Tracking API
+### 📋 [Complaint Tracking API](https://github.com/aslidundar/SikayetTakipAPI)
 A Web API project developed with ASP.NET Core and SQL Server for managing complaints.
 
-### 📊 IOT-20 Sensor Data API
+### 📊 [IOT-20 Sensor Data API](https://github.com/aslidundar/IOT20-SensorAPI_ARA_DEMO)
 A sensor data API project using FastAPI and PostgreSQL, focusing on database indexing, query performance, and performance testing.
 
 *Project is currently in progress.*
