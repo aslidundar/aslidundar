@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Aslı Dündar! 👋
 
-<!--
-**aslidundar/aslidundar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student interested in backend development, database technologies, and data-oriented projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy developing applications, working with databases, and improving my software development skills through practical projects.
+
+## 🛠️ Technologies & Tools
+
+- **Languages:** C#, Python, SQL
+- **Backend:** ASP.NET Core, FastAPI
+- **Databases:** Microsoft SQL Server, PostgreSQL
+- **Tools:** Git, GitHub, Entity Framework Core, SQLAlchemy
+
+## 🚀 Featured Projects
+
+### 🔐 Password Management API
+A secure password management Web API built with ASP.NET Core 8, Entity Framework Core, and Microsoft SQL Server.
+
+### 📋 Complaint Tracking API
+A Web API project developed with ASP.NET Core and SQL Server for managing complaints.
+
+### 📊 IOT-20 Sensor Data API
+A sensor data API project using FastAPI and PostgreSQL, focusing on database indexing, query performance, and performance testing.
+
+*Project is currently in progress.*
+
+## 📚 Currently Learning
+
+- Data analysis and visualization with Power BI
+- Database optimization
+- Backend development
+
+## 📫 Connect with Me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/aslidundar)
